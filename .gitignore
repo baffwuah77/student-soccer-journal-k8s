@@ -1,0 +1,14 @@
+# Ignore sensitive files
+secrets-prod.yaml
+*.key
+*.pem
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
